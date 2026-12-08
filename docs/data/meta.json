@@ -1,6 +1,6 @@
 {
   "title": "California Ballot Guide",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "elections": [
     {
       "date": "2026-06-02",
@@ -48,5 +48,5 @@
       "snapshot": null
     }
   ],
-  "default_as_of": "2026-12-01"
+  "default_as_of": "2026-12-08"
 }
